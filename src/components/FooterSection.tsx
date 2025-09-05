@@ -29,23 +29,14 @@ const FooterSection = () => {
             </ul>
           </div>
 
-          {/* Legal */}
-          <div className="space-y-4">
-            <h4 className="text-lg font-semibold">Legal</h4>
-            <ul className="space-y-2">
-              <li><a href="#privacy" className="text-muted-foreground hover:text-accent transition-colors">Privacy Policy</a></li>
-              <li><a href="#terms" className="text-muted-foreground hover:text-accent transition-colors">Terms of Service</a></li>
-              
-            </ul>
-          </div>
-
+         
           {/* Contact */}
           <div className="space-y-4">
             <h4 className="text-lg font-semibold">Contact</h4>
             <div className="space-y-3">
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-accent" />
-                <span className="text-muted-foreground text-sm">support@supersurvey.com</span>
+                <span className="text-muted-foreground text-sm"><a href="mailto:supers.surveys@gmail.com">support@supersurvey.com</a></span>
               </div>
               <div className="flex items-center gap-2">
                 <MapPin className="w-4 h-4 text-accent" />
